@@ -7,4 +7,13 @@ requires-python = ">=3.12"
 dependencies = [
     "jupyter>=1.1.1",
     "pandas>=2.3.3",
+    "psycopg2>=2.9.11",
+    "pyarrow>=23.0.0",
+    "sqlalchemy>=2.0.46",
+    "tqdm>=4.67.1",
+]
+
+[dependency-groups]
+dev = [
+    "pgcli>=4.4.0",
 ]
